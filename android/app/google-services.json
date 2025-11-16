@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585422773149",
+    "project_id": "inventoryelectron",
+    "storage_bucket": "inventoryelectron.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585422773149:android:1fd628248e7b954fd12d74",
+        "android_client_info": {
+          "package_name": "com.inventorymobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBstIwZ3IJGNqPMcymE1G3H6c-ZQ3RCo1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
