@@ -26,24 +26,9 @@ function App() {
 
 
   useEffect(()=>{
-  // const fetchData = async () => {
-  //   fetchBalanceData()
-  // }
-  // console.log(fetchData);
-//   const fetchBalanceData = async () => {
-//     try {
-//       const res = await fetch("http://10.0.2.2:4000/inventory");
-//       const json = await res.json();
-//       console.log("API RESULT:", json);
-//       alert("Items found: " + json.items.length);
-//     } catch (err) {
-//       console.log("API ERROR:", err);
-//       alert("Error: " + err.message);
-//     }
-//   };
 
-//  fetchBalanceData();
   dispatch(fetchInventory());
+  
   }, [])
 
 
@@ -59,30 +44,30 @@ function App() {
   );
 }
 
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-  console.log('App content. ..ooo')
+// function AppContent() {
+//   const safeAreaInsets = useSafeAreaInsets();
+//   console.log('App content. ..ooo')
 
-  return (
-    <View style={styles.container}>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
-      <Text>Hello, this is a sample React Native App!</Text>
+//   return (
+//     <View style={styles.container}>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
+//       <Text>Hello, this is a sample React Native App!</Text>
       
-      {/* <NewAppScreen
-        templateFileName="App.jsx"
-        safeAreaInsets={safeAreaInsets}
-      /> */}
-    </View>
-  );
-}
+//       {/* <NewAppScreen
+//         templateFileName="App.jsx"
+//         safeAreaInsets={safeAreaInsets}
+//       /> */}
+//     </View>
+//   );
+// }
 
 const styles = StyleSheet.create({
   container: {
